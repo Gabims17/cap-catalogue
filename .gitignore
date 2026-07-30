@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Virtual environment
+.venv/
+
+# Local database (back this up by copying the file, not via git)
+*.sqlite
+*.sqlite-journal
+
+# Saved images (back these up by copying the folder, not via git)
+photos/
+
+# Python noise
+__pycache__/
+*.pyc
